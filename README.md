@@ -1,227 +1,289 @@
-<img src="0S5A4359.JPG" alt="GitHub Banner" width="100%" height="70%" />
-
-# Hey there, I'm Hari Haran 👋🏼
-
-🎯 Aspiring Full Stack Developer | AI Explorer | Startup Dreamer  
-🧠 Passionate about solving real-world problems using code & creativity  
-🌐 Currently building cool things at [haridev.tech](https://haridev.tech)
-
----
-
-### 🚀 Tech Stack & Tools
-
-#### 👨‍💻 Languages & Runtime
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-
-#### 🌐 Frontend & Animation
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![GSAP](https://img.shields.io/badge/gsap-%2388CE02.svg?style=for-the-badge&logo=greensock&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/framer%20motion-%23black.svg?style=for-the-badge&logo=framer&logoColor=blue)
-
-#### 🔧 Backend & APIs
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-%23009639.svg?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Tornado](https://img.shields.io/badge/tornado-%230099cc.svg?style=for-the-badge&logo=python&logoColor=white)
-
-#### 🧠 AI/ML
-![PyTorch](https://img.shields.io/badge/pytorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/tensorflow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=black)
-![EasyOCR](https://img.shields.io/badge/EasyOCR-%2332C766.svg?style=for-the-badge&logo=python&logoColor=white)
-![Transformers](https://img.shields.io/badge/HuggingFace_Transformers-%23FFD21F.svg?style=for-the-badge&logo=huggingface&logoColor=black)
-
-#### 🗄️ Database & Dev Tools
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FD5C63?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-
-📐 **Architecture & Concepts**  
-N-Tier Design · REST & GraphQL APIs · Caching Strategies · Microservices · JWT Auth · Low-Code Builder · Sketch-to-Code AI
-
----
-
-# 🚀 Projects by Hariharan K
-
-Welcome to my portfolio! Here's a showcase of my top full-stack and AI-based projects, combining frontend finesse with backend logic and intelligent automation.
-
----
-
-## 🧠 1. No-Code AI Platform (Sketch-to-Code)
-
-### 🔍 What it does:
-This project allows users to draw UI layouts (like buttons, textboxes, etc.) on paper or a canvas. The system uses AI to understand the sketch and automatically convert it into production-ready **React.js code**.
-
-### ⚙️ How it works:
-- 🖼️ **Image Processing**: Sketch is preprocessed using OpenCV.  
-- 🔍 **Text & Element Detection**: EasyOCR reads text from the sketch (e.g., "Submit", "Email").  
-- 🧠 **Model Prediction**: Transformers identify UI components.  
-- 🧾 **Code Generation**: Generates equivalent React code with structure and styles.  
-- 📥 **Download Output**: Final code is downloadable for developers.
-
-### 💡 Technologies Used:
-
-**Frontend:**  
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)  
-![Fabric.js](https://img.shields.io/badge/Fabric.js-%23F0DB4F.svg?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Backend / AI:**  
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)  
-![FastAPI](https://img.shields.io/badge/FastAPI-%23009639.svg?style=for-the-badge&logo=fastapi&logoColor=white)  
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=black)  
-![EasyOCR](https://img.shields.io/badge/EasyOCR-%2332C766.svg?style=for-the-badge&logo=python&logoColor=white)  
-![Transformers](https://img.shields.io/badge/transformers-%23FFD21F.svg?style=for-the-badge&logo=huggingface&logoColor=black)  
-![PyTorch](https://img.shields.io/badge/pytorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
-
----
-
-## 🧩 2. Drag-and-Drop App Builder
-
-### 🔍 What it does:
-A visual platform where users can build responsive UI by dragging components like buttons, text boxes, images, etc., and export complete React code.
-
-### ⚙️ How it works:
-- 🎨 Drag UI components on a visual editor.  
-- ⚙️ Customize properties (text, color, size).  
-- 📦 Generate clean React + Tailwind code.  
-- 💾 Save/load templates from MongoDB.
-
-### 💡 Technologies Used:
-
-**Frontend:**  
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)  
-![Framer Motion](https://img.shields.io/badge/framer%20motion-%23black.svg?style=for-the-badge&logo=framer&logoColor=blue)  
-![GSAP](https://img.shields.io/badge/gsap-%2388CE02.svg?style=for-the-badge&logo=greensock&logoColor=white)
-
-**Backend:**  
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)  
-![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white)  
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)  
-![Redux](https://img.shields.io/badge/redux-%23764ABC.svg?style=for-the-badge&logo=redux&logoColor=white)
-
----
-
-## 📩 3. Unified Mail Client
-
-### 🔍 What it does:
-A single platform to manage multiple email providers (Gmail, Outlook) in one UI.
-
-### ⚙️ How it works:
-- 🔑 Uses OAuth or IMAP to access user inboxes.  
-- 📬 Combines and displays email threads.  
-- 🔎 Search with tags, filters, and keywords.
-
-### 💡 Technologies Used:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  
-![FastAPI](https://img.shields.io/badge/FastAPI-%23009639.svg?style=for-the-badge&logo=fastapi&logoColor=white)  
-![Redux](https://img.shields.io/badge/redux-%23764ABC.svg?style=for-the-badge&logo=redux&logoColor=white)  
-![OAuth2](https://img.shields.io/badge/OAuth2-%23100000.svg?style=for-the-badge&logo=oauth&logoColor=white)
-
----
-
-## 📊 4. Smart Dashboard for Farmers
-
-### 🔍 What it does:
-A real-time data dashboard for farmers to view weather, soil health, and critical farming stats.
-
-### ⚙️ How it works:
-- ⛅ Gets weather data from OpenWeatherMap API.  
-- 🌱 Displays soil moisture, humidity, etc.  
-- 📊 Easy-to-read graphs and insights.
-
-### 💡 Technologies Used:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  
-![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chartdotjs&logoColor=white)  
-![Recharts](https://img.shields.io/badge/recharts-%23FFDD57.svg?style=for-the-badge&logo=recharts&logoColor=black)  
-![FastAPI](https://img.shields.io/badge/FastAPI-%23009639.svg?style=for-the-badge&logo=fastapi&logoColor=white)  
-![OpenWeatherMap](https://img.shields.io/badge/OpenWeatherMap-%23FF7300.svg?style=for-the-badge&logo=openweathermap&logoColor=white)
-
----
-
-## 🧾 5. Expense Tracker App
-
-### 🔍 What it does:
-Track your daily expenses, categorize spending, and manage budgets easily.
-
-### ⚙️ How it works:
-- 🧾 Input expenses by category.  
-- 📅 View weekly/monthly summaries.  
-- 🔒 Optional login + secure sync with MongoDB.
-
-### 💡 Technologies Used:
-![Next.js](https://img.shields.io/badge/next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white)  
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)  
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)  
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)  
-![JWT](https://img.shields.io/badge/JWT-%23007ACC.svg?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
----
-
-## 🧠 Summary of Key Technologies Used Across All Projects
-
-| Area         | Technologies                                                                 |
-|--------------|------------------------------------------------------------------------------|
-| **Frontend** | React.js, Next.js, Tailwind CSS, Bootstrap, GSAP, Framer Motion              |
-| **Backend**  | Node.js, Express.js, Python (FastAPI, Flask, Django, Tornado)                |
-| **AI/ML**    | OpenCV, EasyOCR, PyTorch, TensorFlow, Transformers                           |
-| **Database** | MongoDB, MySQL, SQLite                                                       |
-| **Dev Tools**| Postman, VS Code, GitHub Actions                                             |
-| **Architec.**| Microservices, JWT Auth, REST APIs, N-Tier Design                            |
-
----
-
-📫 **Visit My Portfolio:** [haridev.tech](https://haridev.tech)  
-👨‍💻 **GitHub:** [hariharan7089](https://github.com/hariharan7089)
-
-### 📊 GitHub Stats & Activity
-
+<!-- ═════════════════════════ HEADER ═════════════════════════ -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gowdaman-dev&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gowdaman-dev&theme=react-dark" alt="Activity Graph" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hariharan%20K&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full%20Stack%20Developer%20%E2%80%A2%20Software%20Engineer%20%40%20iinvsys&descAlignY=58&descSize=18" width="100%" alt="Header" />
 </p>
 
----
-
-### 🏆 GitHub Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gowdaman-dev&theme=onedark" />
+  <a href="https://www.hariharank.online">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+Hariharan+%F0%9F%91%8B;Full+Stack+Developer+from+Puducherry%2C+India+%F0%9F%87%AE%F0%9F%87%B3;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+MongoDB;Scalable%2C+secure+%26+visually+engaging+apps+%E2%9C%A8;Turning+UI+sketches+into+code+with+AI+%F0%9F%A7%A0" alt="Typing intro" />
+  </a>
 </p>
 
----
-
-### 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gowdaman-dev/gowdaman-dev/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gowdaman-dev/gowdaman-dev/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/gowdaman-dev/gowdaman-dev/output/github-snake.svg" />
-</picture>
-
----
-
-### 📫 Let's Connect!
+<p align="center">
+  <a href="https://www.hariharank.online"><img src="https://img.shields.io/badge/Portfolio-hariharank.online-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/hariharanfsd"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hariharank007089@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://api.hariharank.online/media/66223f29-5445-4199-a346-b9503edf32ba"><img src="https://img.shields.io/badge/Resume-PDF-9ECE6A?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
+</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/hariharankfsd"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://hariharank.me"><img src="https://img.shields.io/badge/-Portfolio-%23FFC6FE?style=for-the-badge&logo=vercel&logoColor=black"/></a>
-  
+  <img src="https://img.shields.io/badge/📍_Puducherry,_India-1A1B27?style=flat-square" alt="Location" />
+  <img src="https://img.shields.io/badge/💼_Software_Engineer_@_iinvsys-1A1B27?style=flat-square" alt="Current role" />
+  <img src="https://img.shields.io/badge/⏳_1.5+_years_experience-1A1B27?style=flat-square" alt="Experience" />
+  <img src="https://komarev.com/ghpvc/?username=hariharan7089&label=Profile%20views&color=BB9AF7&style=flat-square" alt="Profile views" />
+</p>
+
+<br/>
+
+<!-- ═════════════════════════ ABOUT ═════════════════════════ -->
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="wave" /> About Me
+
+<img align="right" src="0S5A4359.JPG" width="300" alt="Hariharan K" />
+
+I'm a **Full Stack Developer** who blends technical skill with creative vision to build exceptional digital experiences — from pixel-perfect frontends to secure, scalable backends.
+
+- 💼 **Software Engineer at iinvsys Pvt. Ltd.** — shipping features across the *Innomate* web & mobile platforms
+- 🧠 Built a **Sketch-to-Code platform** that turns UI designs into working frontend code with AI
+- 🎓 Built **Ease Bot**, a 3D animated campus navigator for Achariya College of Engineering
+- 🛠️ Running my own **Portfolio CMS** — React admin portal + Express API + Supabase Postgres, in Docker
+- 🔐 Comfortable with **auth flows, OTP, sessions, RabbitMQ, Redis & observability**
+- 🌱 Currently exploring **AI / Computer Vision** and mobile performance engineering
+
+<br clear="right"/>
+
+<!-- ═════════════════════════ IMPACT ═════════════════════════ -->
+## ⚡ Impact at a Glance
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h2>119 → 40 MB</h2><sub>Mobile app size cut by <b>66%</b></sub></td>
+    <td align="center" width="25%"><h2>8s → 2.5s</h2><sub>App startup time, <b>3× faster</b></sub></td>
+    <td align="center" width="25%"><h2>📈 Weekly</h2><sub>Analytics reports for dev, sales, QA & management</sub></td>
+    <td align="center" width="25%"><h2>🚀 2 stores</h2><sub>Releases to the App Store & Google Play</sub></td>
+  </tr>
+</table>
+
+<!-- ═════════════════════════ EXPERIENCE ═════════════════════════ -->
+## 💼 Experience
+
+<details open>
+<summary><b>Software Engineer</b> · iinvsys Private Limited · <i>Nov 2025 – Present</i> · Puducherry, India</summary>
+<br/>
+
+- Delivered feature enhancements across the **Innomate** mobile & web platforms, frontend and backend
+- Built **authentication, session management and OTP verification** workflows
+- Shrunk the app from **119 MB to 40 MB** and startup from **~7–8 s to 2.5 s**
+- Set up threshold alerts for crashes & ANRs with automatic email notifications to owning teams
+- Unified **Grafana** dashboards with **Firebase Analytics** and **BigQuery** data
+- Coordinate production releases to the **Apple App Store** and **Google Play Store**
+- Lead project initiatives for **aiiDrate**; review code, document changes and run solution demos
+
+`JavaScript` `Java` `React` `Node.js` `Firebase Analytics` `BigQuery` `Grafana` `GitLab`
+</details>
+
+<details>
+<summary><b>Front-End Developer</b> · Gzotech Solution · <i>Dec 2024 – Mar 2025</i> · Freelance</summary>
+<br/>
+
+- Delivered the company profile interface with **React, Tailwind CSS, GSAP and Framer Motion**
+- Improved responsiveness with efficient state management and integrated real-time APIs
+- Reduced release-cycle issues through deployment support and frontend bug fixes
+
+`React.js` `Tailwind CSS` `GSAP` `Framer Motion` `REST API` `Git`
+</details>
+
+<details>
+<summary><b>Full-Stack Web Developer</b> · SkillMate Community · <i>Apr 2024 – May 2024</i> · Freelance</summary>
+<br/>
+
+- Built a freelancer–client platform with **React, Tailwind CSS and Firebase**
+- Implemented authentication and real-time updates; built course pages and discussion spaces
+
+`React` `Tailwind CSS` `Firebase Auth` `Firestore`
+</details>
+
+<details>
+<summary><b>Front-End Developer Intern</b> · Vault Of Code · <i>Oct 2023 – Nov 2023</i> · Internship</summary>
+<br/>
+
+- Developed responsive client-facing interfaces and reusable React components
+
+`HTML/CSS` `JavaScript` `React` `Git & GitHub`
+</details>
+
+<!-- ═════════════════════════ TECH STACK ═════════════════════════ -->
+## 🛠️ Tech Stack
+
+<table align="center">
+  <tr>
+    <td align="center" width="150"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,java,py,html,css&perline=12" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite&perline=12" alt="Frontend" /><br/>
+      <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
+      <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white" alt="Zustand" />
+      <img src="https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+      <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />
+      <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,rabbitmq,redis&perline=12" alt="Backend" /><br/>
+      <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
+      <img src="https://img.shields.io/badge/Auth_·_JWT_·_OTP-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="Authentication" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,firebase&perline=12" alt="Databases" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Cloud & Monitoring</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,gcp,grafana,vercel&perline=12" alt="Cloud & Monitoring" /><br/>
+      <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery" />
+      <img src="https://img.shields.io/badge/Firebase_Analytics-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Analytics" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,figma,vscode&perline=12" alt="Tools" /><br/>
+      <img src="https://img.shields.io/badge/Thunder_Client-7A3EF0?style=flat-square&logo=lightning&logoColor=white" alt="Thunder Client" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Exploring</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=fastapi,opencv,pytorch,tensorflow&perline=12" alt="AI/ML" /><br/>
+      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+    </td>
+  </tr>
+</table>
+
+<!-- ═════════════════════════ PROJECTS ═════════════════════════ -->
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Sketch-to-Code Platform</h3>
+      <p>AI-driven code generation that turns <b>UI sketches into functional frontend code</b>. Draw a layout, get React out.</p>
+      <img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,mui" alt="Sketch-to-Code stack" /><br/>
+      <sub><code>Canvas API</code> <code>Fabric.js</code> <code>GrapesJS</code> <code>AI</code></sub>
+      <p>
+        <a href="https://github.com/hariharan7089/nocode"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+        <img src="https://img.shields.io/badge/⭐_Featured-E0AF68?style=flat-square" alt="Featured" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Ease Bot</h3>
+      <p>A <b>3D animated campus navigation</b> assistant for Achariya College of Engineering, Puducherry.</p>
+      <img src="https://skillicons.dev/icons?i=react,firebase,nodejs" alt="Ease Bot stack" /><br/>
+      <sub><code>3D</code> <code>AI</code> <code>Firebase</code></sub>
+      <p>
+        <a href="https://www.hariharank.online"><img src="https://img.shields.io/badge/View_on_portfolio-7AA2F7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+        <img src="https://img.shields.io/badge/⭐_Featured-E0AF68?style=flat-square" alt="Featured" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📦 Inventory Management System</h3>
+      <p>A <b>role-based stock tracking</b> solution — real-time inventory, invoices, CSV export and secure login.</p>
+      <img src="https://skillicons.dev/icons?i=nextjs,ts,mongodb,tailwind" alt="Inventory stack" /><br/>
+      <sub><code>NextAuth</code> <code>shadcn/ui</code> <code>TanStack Table</code> <code>Framer Motion</code></sub>
+      <p>
+        <a href="https://shopify-psi-orcin.vercel.app"><img src="https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+        <a href="https://github.com/hariharan7089/shopify"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗓️ MeetUpIn</h3>
+      <p>Discover, create and join <b>local events and meetups</b> based on shared interests, with real-time interactions.</p>
+      <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind" alt="MeetUpIn stack" /><br/>
+      <sub><code>Real-time</code> <code>Event management</code></sub>
+      <p>
+        <a href="https://github.com/hariharan7089/MeetUpIn"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗂️ Portfolio Studio</h3>
+      <p>My own <b>portfolio CMS</b>: an admin portal for profile, projects, skills, experience and media, backed by a public JSON API.</p>
+      <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,postgres,supabase,docker" alt="Portfolio Studio stack" /><br/>
+      <sub><code>Drag-to-reorder</code> <code>Media uploads</code> <code>Token auth</code></sub>
+      <p>
+        <a href="https://admin-portal-ashen-seven.vercel.app"><img src="https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+        <a href="https://github.com/hariharan7089/admin-portal"><img src="https://img.shields.io/badge/Frontend-181717?style=flat-square&logo=github&logoColor=white" alt="Frontend code" /></a>
+        <a href="https://github.com/hariharan7089/Backend"><img src="https://img.shields.io/badge/API-181717?style=flat-square&logo=github&logoColor=white" alt="API code" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 Learning Management System</h3>
+      <p>A secure, interactive <b>LMS</b> with built-in PDF viewing and <b>AI-powered content reading</b> (text-to-speech).</p>
+      <img src="https://skillicons.dev/icons?i=nextjs,mongodb,firebase,nodejs" alt="LMS stack" /><br/>
+      <sub><code>PDF.js</code> <code>Text-to-Speech</code> <code>NextAuth</code> <code>GSAP</code></sub>
+      <p>
+        <a href="https://github.com/hariharan7089/edu"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📊 E-Commerce Dashboard</h3>
+      <p>A full admin dashboard for <b>products, orders and customers</b>, built on a <b>microservices architecture</b> with rich charts.</p>
+      <img src="https://skillicons.dev/icons?i=react,nodejs,mongodb" alt="Dashboard stack" /> &nbsp; <sub><code>Chart.js</code> <code>Microservices</code></sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://www.hariharank.online"><img src="https://img.shields.io/badge/See_all_projects_on_my_portfolio_→-7AA2F7?style=for-the-badge" alt="See all projects" /></a>
+</p>
+
+<!-- ═════════════════════════ STATS ═════════════════════════ -->
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hariharan7089&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hariharan7089&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=hariharan7089&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hariharan7089&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+</p>
+
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=hariharan7089&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
+</p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hariharan7089/hariharan7089/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hariharan7089/hariharan7089/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/hariharan7089/hariharan7089/output/github-snake.svg" />
+  </picture>
+</p>
+
+<!-- ═════════════════════════ FOOTER ═════════════════════════ -->
+## 🤝 Let's Connect
+
+<p align="center">
+  <i>Open to new opportunities, freelance work and interesting collaborations — say hi!</i>
+</p>
+
+<p align="center">
+  <a href="https://www.hariharank.online"><img src="https://img.shields.io/badge/Portfolio-hariharank.online-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/hariharanfsd"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hariharank007089@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/hariharan7089"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="Footer" />
 </p>
