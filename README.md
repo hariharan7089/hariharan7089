@@ -251,13 +251,13 @@ I'm a **Full Stack Developer** who blends technical skill with creative vision t
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hariharan7089&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hariharan7089&theme=tokyonight" alt="Contribution activity" />
 </p>
 
 ## 🏆 Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hariharan7089&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=hariharan7089&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
 </p>
 
 ## 🐍 Contribution Snake
